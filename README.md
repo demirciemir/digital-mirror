@@ -52,10 +52,5 @@ Projeyi yerel ortamınızda (local) çalıştırmak için aşağıdaki adımlar�
 - PHP 8.2+
 - Composer
 - Node.js & NPM
-
-### Kurulum Adımları
-
-1. **Projeyi Klonlayın:**
-   ```bash
    git clone https://github.com/kullaniciadi/digital-mirror.git
    cd digital-mirror
