@@ -1,0 +1,107 @@
+{
+    "platform": "Youtube",
+    "data_points": [
+        {
+            "category": "Cihaz ve Ağ Bilgileri (Device & Network)",
+            "data_name": "Cihaz: Donanım ve Sistem Özellikleri",
+            "description": "Kullanıcıyı ve cihazını ayırt etmeye yarayan kimlikler, tarayıcı türü ve işletim sistemi ayarlarıdır.",
+            "evidence_quote": "Topladığımız bilgiler arasında benzersiz tanımlayıcılar, tarayıcı türü ve ayarları, cihaz türü ve ayarları, işletim sistemi... yer alır."
+        },
+        {
+            "category": "Cihaz ve Ağ Bilgileri (Device & Network)",
+            "data_name": "Ağ: ISS ve Mobil Şebeke",
+            "description": "Kullanıcının hücresel bağlantı sağladığı telekomünikasyon şirketi ve telefon numarasıdır.",
+            "evidence_quote": "...operatör adı ve telefon numarası da dahil olmak üzere mobil ağ bilgileri ve uygulama sürüm numarası yer alır."
+        },
+        {
+            "category": "Cihaz ve Ağ Bilgileri (Device & Network)",
+            "data_name": "Ağ: IP ve Bağlantı Verileri",
+            "description": "Cihazın ağ adresi, sunucuya yapılan bağlantı isteklerinin saati ve bir önceki web adresinin kaydıdır.",
+            "evidence_quote": "IP adresi, kilitlenme raporları, sistem etkinliği ve isteğinizin tarihi, zamanı ile yönlendiren URL'si bu kapsamda toplanan bilgilerden bazılarıdır."
+        },
+        {
+            "category": "Cihaz ve Ağ Bilgileri (Device & Network)",
+            "data_name": "Davranış: Çökme ve Performans Logları",
+            "description": "Kullanıcının cihazında kurulu olan diğer yazılımlar ve sistem hata loglarıdır.",
+            "evidence_quote": "Cihazınızın türü ve operatör adı, kilitlenme raporları, yüklediğiniz uygulamalar... buna dahildir."
+        },
+        {
+            "category": "Cihaz ve Ağ Bilgileri (Device & Network)",
+            "data_name": "Cihaz: Batarya (Pil) ve Sinyal",
+            "description": "Cihazın anlık güç durumu veya şarj azalmasıyla ilgili sensör / sistem verisidir.",
+            "evidence_quote": "Bu bilgiler, otomatik ürün güncellemeleri ve piliniz azaldığında ekranınızın karartılması gibi özellikler sunmamıza yardımcı olur."
+        },
+        {
+            "category": "Kimlik ve Finans Bilgileri (Identity & Finance)",
+            "data_name": "Kimlik: Hesap Giriş Bilgileri",
+            "description": "Platforma kayıt olurken verilen birincil kimlik doğrulama bilgileridir.",
+            "evidence_quote": "Google Hesabı oluştururken bize adınız ve şifreniz gibi kişisel bilgiler sağlarsınız... hizmetlerimizle ilgili güncellemeler almak için e-posta adresinizi vermeniz gibi."
+        },
+        {
+            "category": "Kimlik ve Finans Bilgileri (Identity & Finance)",
+            "data_name": "Finans: Ödeme ve Fatura Bilgileri",
+            "description": "Hesaba manuel olarak eklenen iletişim numarası ve finansal ödeme aracı detaylarıdır.",
+            "evidence_quote": "Ayrıca hesabınıza telefon numarası veya ödeme bilgileri de ekleyebilirsiniz."
+        },
+        {
+            "category": "Davranışsal ve Etkileşim Verileri (Behavioral)",
+            "data_name": "İçerik: Yüklenen Medya ve Yorumlar",
+            "description": "Kullanıcının yüklediği medyalar, yazdığı e-postalar, dosyalar ve YouTube video yorumlarıdır.",
+            "evidence_quote": "Buna, yazdığınız ve aldığınız e-postalar, kaydettiğiniz fotoğraf ve videolar, oluşturduğunuz dokümanlar ile e-tablolar ve YouTube videolarına yaptığınız yorumlar dahildir."
+        },
+        {
+            "category": "Davranışsal ve Etkileşim Verileri (Behavioral)",
+            "data_name": "Davranış: Arama ve Tarama Geçmişi",
+            "description": "Platform motorunda yapılan sorgular ve görüntülenen videoların geçmiş kaydıdır.",
+            "evidence_quote": "Aradığınız terimler, İzlediğiniz videolar"
+        },
+        {
+            "category": "Davranışsal ve Etkileşim Verileri (Behavioral)",
+            "data_name": "Davranış: Reklam ve Ticari Etkileşimler",
+            "description": "Kullanıcının reklamlara verdiği tepkiler, e-ticaret işlemleri ve etkileşim kurduğu kişi ağıdır.",
+            "evidence_quote": "İçerik ile reklam görüntülemeleri ve etkileşimleri... Satın alma etkinliği, İletişim kurduğunuz veya içerik paylaştığınız kişiler"
+        },
+        {
+            "category": "Davranışsal ve Etkileşim Verileri (Behavioral)",
+            "data_name": "Davranış: Çapraz Uygulama Tarama Geçmişi",
+            "description": "Google dışındaki entegre uygulamalardaki aktiviteler ve Chrome'dan aktarılan gezinme geçmişidir.",
+            "evidence_quote": "Hizmetlerimizi kullanan üçüncü taraf sitelerdeki ve uygulamalardaki etkinlikler, Google Hesabınızla senkronize ettiğiniz Chrome tarama geçmişi"
+        },
+        {
+            "category": "Davranışsal ve Etkileşim Verileri (Behavioral)",
+            "data_name": "İçerik: Biyometrik Analiz (Yüz/Ses)",
+            "description": "Kullanıcının platform üzerinde oluşturduğu işitsel kayıtlar ve asistan ile olan konuşmalarıdır.",
+            "evidence_quote": "Konuşma ve ses bilgileri ...kaydedilmiş kullanıcı sesi örneklerini analiz edip dinleyerek..."
+        },
+        {
+            "category": "Davranışsal ve Etkileşim Verileri (Behavioral)",
+            "data_name": "Davranış: İletişim Metadataları (Loglar)",
+            "description": "İletişim hizmetleri kullanıldığında hedeflenen numaralar, süreler ve mesaj istatistikleri gibi detaylı trafik verileridir.",
+            "evidence_quote": "...telefon numaranız, arayan tarafın numarası, aramayı alan tarafın numarası, yönlendirilen numaralar, gönderen ve alıcı e-posta adresi, arama ve mesajların tarihleri ile saatleri, aramaların süreleri, yönlendirme bilgileri, aramalar ile mesajların türleri ve miktarları gibi arama ve mesaj günlüğü bilgilerini toplayabiliriz."
+        },
+        {
+            "category": "Davranışsal ve Etkileşim Verileri (Behavioral)",
+            "data_name": "Davranış: Çapraz Platform İzleme",
+            "description": "Kullanıcı etkinliklerinin hizmetler ve farklı cihazlar arasında birleştirilerek işlendiğini kanıtlayan beyandır.",
+            "evidence_quote": "Google'ın gizlilik ilkelerine bağlıyız. Topladığımız bilgileri yukarıda açıklanan amaçlar doğrultusunda hizmetlerimiz genelinde ve cihazlarınızda kullanabiliriz."
+        },
+        {
+            "category": "Fiziksel ve Konum Verileri (Location)",
+            "data_name": "Konum: Kesin (GPS)",
+            "description": "Cihaz üzerindeki GPS donanımı ve diğer fiziksel sensörler aracılığıyla saptanan konumdur.",
+            "evidence_quote": "GPS ve cihazınızdaki diğer sensör verileri"
+        },
+        {
+            "category": "Fiziksel ve Konum Verileri (Location)",
+            "data_name": "Konum: Yaklaşık (Ağ/IP Tabanlı)",
+            "description": "Kullanıcının bulunduğu yerdeki yakındaki Wi-Fi, baz istasyonu ve Bluetooth cihaz sinyalleridir.",
+            "evidence_quote": "Kablosuz ağ erişim noktaları, baz istasyonları ve Bluetooth'un etkin olduğu cihazlar gibi cihazınızın yakınındaki öğelerle ilgili bilgiler"
+        },
+        {
+            "category": "Fiziksel ve Konum Verileri (Location)",
+            "data_name": "Konum: Etiketlenmiş (Sabit)",
+            "description": "Kullanıcının ev veya iş yeri olarak bizzat girdiği ve sisteme kaydettiği coğrafi adreslerdir.",
+            "evidence_quote": "...ev ya da iş yeri olarak etiketlediğiniz yerler gibi Google hizmetlerindeki etkinliğiniz"
+        }
+    ]
+}

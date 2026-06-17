@@ -1,0 +1,30 @@
+{
+    "_meta": {
+        "platform": "platform-slug",
+        "platform_name": "Platform Adı",
+        "company": "company-slug",
+        "company_name": "Şirket Adı",
+        "source": "Resmi gizlilik politikası URL veya döküman adı",
+        "analyzed_by": "NotebookLM",
+        "version": "1.0"
+    },
+    "data_points": [
+        {
+            "data_name": "Örnek Veri Adı",
+            "category": "Device",
+            "description": "Bu verinin ne olduğuna dair teknik açıklama.",
+            "evidence_quote": "Resmi sözleşmeden alınan birebir alıntı cümlesi.",
+            "collection_status": "collected",
+            "inference_rules": [
+                {
+                    "logic_rule": {
+                        "condition": "örnek koşul",
+                        "notes": "isteğe bağlı ek not"
+                    },
+                    "inferred_result": "Çıkarılan gölge profil özelliği",
+                    "weight": 7
+                }
+            ]
+        }
+    ]
+}

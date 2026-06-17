@@ -1,0 +1,137 @@
+{
+  "platform": "TikTok",
+  "data_points": [
+    {
+      "category": "Kimlik Bilgileri (Identity)",
+      "data_name": "Kimlik: Hesap Giriş Bilgileri",
+      "description": "Kullanıcı adı ve parola gibi hesaba erişimi sağlayan temel bilgiler.",
+      "evidence_quote": "Platform'a kayıt olduğunuzda bize, kullanıcı adınız, parolanız... birtakım bilgilerinizi sunmaktasınız."
+    },
+    {
+      "category": "Kimlik Bilgileri (Identity)",
+      "data_name": "Kimlik: Temel İletişim Verileri",
+      "description": "Hesap oluşturma ve doğrulama için kullanılan e-posta adresi ve telefon numarası.",
+      "evidence_quote": "E-posta adresiniz ve/veya telefon numaranız dâhil olmak üzere bilgi verirsiniz."
+    },
+    {
+      "category": "Kimlik Bilgileri (Identity)",
+      "data_name": "Kimlik: Yaş ve Doğum Tarihi",
+      "description": "Kullanıcının platform kurallarına uygunluğunu denetlemek için beyan ettiği doğum tarihi.",
+      "evidence_quote": "Platforma kaydolduğunuzda bize... doğum tarihiniz (varsa)... dâhil olmak üzere bilgi verirsiniz."
+    },
+    {
+      "category": "Kimlik Bilgileri (Identity)",
+      "data_name": "İçerik: Biyografi ve Profil Medyası",
+      "description": "Kullanıcının profilinde sergilemek için yüklediği fotoğraf veya tanıtım videosu.",
+      "evidence_quote": "Kullanıcı hesabınızda açıkladığınız bilgiler ve fotoğrafınız veya profil videonuz dâhil olmak üzere bilgi verirsiniz."
+    },
+    {
+      "category": "Resmi Belgeler (Official Documentation)",
+      "data_name": "Kimlik: Resmi Belgeler (TCKN)",
+      "description": "Vatandaşlık doğrulaması ve yaş ispatı gereken kritik hallerde toplanan kimlik numarası.",
+      "evidence_quote": "Kimlik doğrulama veya yaş ispatının gerekli olduğu belirli hallerde T.C. kimlik numarası bilgilerini de toplayabiliriz."
+    },
+    {
+      "category": "Resmi Belgeler (Official Documentation)",
+      "data_name": "Kimlik: Yaş ve Kimlik Doğrulama Belgeleri",
+      "description": "Pro hesap başvuruları, canlı yayın yetkisi veya doğrulanmış hesaplar için talep edilen resmi dokümanlar.",
+      "evidence_quote": "Belirli özellikleri kullanmak ya da bir Pro Hesabı için başvurduğunuzda... bazen kimlik veya yaş kanıtı sağlamanızı isteriz."
+    },
+    {
+      "category": "Finansal Bilgiler (Finance)",
+      "data_name": "Finans: Ödeme ve Fatura Bilgileri",
+      "description": "Kredi kartı numarası, PayPal bilgileri, faturalandırma ve teslimat adresi detayları.",
+      "evidence_quote": "Ödeme kartı bilgileri, faturalandırma, teslimat ve iletişim bilgileri... gibi bilgileri toplarız."
+    },
+    {
+      "category": "Finansal Bilgiler (Finance)",
+      "data_name": "Finans: Satın Alma ve Harcama Geçmişi",
+      "description": "Sanal jeton alımları, alışveriş tutarları ve işlem tarihleri.",
+      "evidence_quote": "Satın alımları yaptığınız tarihe ve harcadığınız tutara ilişkin bilgilerin kaydını tutmaktayız."
+    },
+    {
+      "category": "Finansal Bilgiler (Finance)",
+      "data_name": "Finans: Ödeme ve İşlem Detayları",
+      "description": "Ödemelerin takibi ve doğrulanması için kullanılan benzersiz işlem numaraları.",
+      "evidence_quote": "Ödeme yapmanız üzerine hesabınıza doğru tutarda sikke (coin) aktarabilmemiz için işlem kimliği verinizi de paylaşıyor olacağız."
+    },
+    {
+      "category": "Sosyal Ağ Verileri (Social & Contacts)",
+      "data_name": "Sosyal: Telefon Rehberi Senkronizasyonu",
+      "description": "Cihaz rehberinden çekilen kişi adları, numaraları ve e-posta adresleri.",
+      "evidence_quote": "Telefonunuzda kayıtlı kişileri senkronize etmeyi seçerseniz adlar, telefon numaraları ve e-posta adresleri gibi bilgilere erişecek ve bunları toplayacağız."
+    },
+    {
+      "category": "Sosyal Ağ Verileri (Social & Contacts)",
+      "data_name": "Sosyal: Ağ ve Bağlantılar",
+      "description": "Facebook, Google, Twitter gibi ağlar üzerinden bağlanıldığında çekilen herkese açık profil verileri.",
+      "evidence_quote": "Sosyal ağ hesap bilgilerini kullanarak Platform'a kayıt olmak durumunda, kullanıcı adınız, herkese açık profiliniz ve söz konusu hesapla ilişkili diğer bilgiler."
+    },
+    {
+      "category": "Teknik Veriler (Device & Network)",
+      "data_name": "Cihaz: Donanım ve Sistem Özellikleri",
+      "description": "Cihaz modeli, işletim sistemi, ekran çözünürlüğü, pil durumu ve uygulama adları.",
+      "evidence_quote": "Cihazınızın modeli, cihaz sisteminiz, ağ türünüz, ekran çözünürlüğünüz ve işletim sisteminiz, uygulama ve dosya adları, pil durumu gibi bilgileri toplarız."
+    },
+    {
+      "category": "Teknik Veriler (Device & Network)",
+      "data_name": "Ağ: IP ve Bağlantı Verileri",
+      "description": "IP adresi, mobil operatör ve zaman dilimi ayarları.",
+      "evidence_quote": "IP adresiniz, kullanıcı temsilciniz, mobil operatörünüz, zaman dilimi ayarlarınız gibi belirli bilgileri toplarız."
+    },
+    {
+      "category": "Teknik Veriler (Device & Network)",
+      "data_name": "Cihaz: Fiziksel Etkileşimler ve Sensörler",
+      "description": "Klavye kullanım ritmi (biometric typing) ve bağlı ses cihazlarının detayları.",
+      "evidence_quote": "Tuş vuruşu biçimleri veya ritimleri, ses ayarları ve bağlı ses cihazları gibi belirli bilgileri toplarız."
+    },
+    {
+      "category": "Davranışsal Veriler (Behavioral)",
+      "data_name": "Davranış: İçerik Etkileşimi ve Kullanım Süresi",
+      "description": "İzlenen videolar, izlenme süreleri, tıklanan reklamlar, arama geçmişi ve favoriler.",
+      "evidence_quote": "Hangi içerikleri görüntülediğiniz, içeriği ne kadar süreyle görüntülediğiniz, izlediğiniz videolar, tarama ve arama geçmişi, beğendiğiniz içerikler."
+    },
+    {
+      "category": "Davranışsal Veriler (Behavioral)",
+      "data_name": "Davranış: İletişim Metadataları (Loglar)",
+      "description": "Mesajların metin içeriği ile gönderim/okunma zamanları ve katılımcı bilgileri.",
+      "evidence_quote": "Mesajın içeriğini ve mesajın ne zaman gönderildiği, alındığı veya okunduğu ve mesaj katılımcıları gibi bilgileri içerir."
+    },
+    {
+      "category": "Davranışsal Veriler (Behavioral)",
+      "data_name": "Davranış: Uygulama Tercihleri",
+      "description": "Uygulama içinde seçilen dil ve diğer özelleştirilmiş tercihler.",
+      "evidence_quote": "Belirlediğiniz tercihler (örneğin dil seçimi) dahil Platform’da ürettiğiniz içeriğe dair bilgilerinizi işlemekteyiz."
+    },
+    {
+      "category": "İçerik ve Biyometrik (Content & Biometrics)",
+      "data_name": "İçerik: Yüklenen Medya ve Yorumlar",
+      "description": "Kullanıcının paylaştığı tüm video, fotoğraf ve yazdığı yorumlar.",
+      "evidence_quote": "Yüklediğiniz veya oluşturduğunuz fotoğraflar ve videolar ve yaptığınız yorumlar dahil Platform’da ürettiğiniz içeriğe dair bilgilerinizi işlemekteyiz."
+    },
+    {
+      "category": "İçerik ve Biyometrik (Content & Biometrics)",
+      "data_name": "İçerik: Biyometrik Analiz (Yüz/Ses)",
+      "description": "Yüz ve vücut özellikleri, ses niteliği, konuşulanların metne dökülmesi ve videodaki nesne/manzara tespiti.",
+      "evidence_quote": "Nesneleri ve manzarayı tanımlama, yüz ve vücut özellikleri, sesin niteliği ve Kullanıcı İçeriğinizde konuşulan sözcüklerin metni gibi bilgileri toplayabiliriz."
+    },
+    {
+      "category": "İçerik ve Biyometrik (Content & Biometrics)",
+      "data_name": "Cihaz: Cihaz Panosu (Clipboard)",
+      "description": "Kopyalanan metin, görsel ve videoların platform tarafından okunması.",
+      "evidence_quote": "Cihazınızın panosunda bulunan metin, görüntü ve video dâhil içeriğe izninizle erişebiliriz."
+    },
+    {
+      "category": "Konum Verileri (Location)",
+      "data_name": "Konum: Kesin (GPS)",
+      "description": "Kullanıcının izniyle cihaz GPS'inden alınan tam coğrafi koordinatlar.",
+      "evidence_quote": "SIM kartınıza ve/veya IP adresinize dayalı yaklaşık konum... İzninizle, kesin konum verilerini de toplayabiliriz (GPS gibi)."
+    },
+    {
+      "category": "Konum Verileri (Location)",
+      "data_name": "Konum: Yaklaşık (Ağ/IP Tabanlı)",
+      "description": "IP adresi veya SIM kartı üzerinden hesaplanan genel bölge konumu.",
+      "evidence_quote": "SIM kartınıza ve/veya IP adresinize dayalı yaklaşık konum... İzninizle, kesin konum verilerini de toplayabiliriz (GPS gibi)."
+    }
+  ]
+}

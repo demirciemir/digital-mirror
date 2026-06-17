@@ -1,0 +1,113 @@
+{
+    "platform": "WhatsApp",
+    "data_points": [
+        {
+            "category": "Kimlik ve Finans Bilgileri",
+            "data_name": "Kimlik: Temel İletişim Verileri",
+            "description": "Hesap oluşturmak ve hizmeti kullanmak için zorunlu olarak istenen temel iletişim verisidir [1].",
+            "evidence_quote": "WhatsApp hesabı oluşturmak için cep telefonu numaranızı ve tercih ettiğiniz bir profil adı dahil olmak üzere temel bilgilerinizi sağlamanız gerekir. [1]"
+        },
+        {
+            "category": "Kimlik ve Finans Bilgileri",
+            "data_name": "Kimlik: Hesap Giriş Bilgileri",
+            "description": "Hesap açılışında kullanıcıdan talep edilen hesap tanımlayıcı ismidir [1].",
+            "evidence_quote": "WhatsApp hesabı oluşturmak için cep telefonu numaranızı ve tercih ettiğiniz bir profil adı dahil olmak üzere temel bilgilerinizi sağlamanız gerekir. [1]"
+        },
+        {
+            "category": "Kimlik ve Finans Bilgileri",
+            "data_name": "İçerik: Biyografi ve Profil Medyası",
+            "description": "Kullanıcının profiline eklediği görsel ve metin tabanlı biyografi verisidir [1].",
+            "evidence_quote": "Hesabınıza bir profil resmi ve 'hakkımda' kısmındaki bilgiler gibi başka bilgiler ekleyebilirsiniz. [1]"
+        },
+        {
+            "category": "Kimlik ve Finans Bilgileri",
+            "data_name": "Sosyal: Telefon Rehberi Senkronizasyonu",
+            "description": "Kullanıcının cihaz rehberinde (adres defterinde) kayıtlı olan başkalarına ait iletişim numaralarıdır [2, 3].",
+            "evidence_quote": "Yürürlükteki yasaların izin vermesi halinde, kişileri yükleme özelliğini kullanarak, Hizmetlerimizi kullananlarınkiler ve diğer kişilerinizinkiler de dahil olmak üzere, adres defterinizdeki telefon numaralarını bize düzenli bir şekilde sağlayabilirsiniz. [3]"
+        },
+        {
+            "category": "Kimlik ve Finans Bilgileri",
+            "data_name": "Finans: Ödeme ve İşlem Detayları",
+            "description": "Finansal işlemlerde kullanılan hesap, miktar ve teslimat (gönderim) adresi detaylarıdır [4].",
+            "evidence_quote": "Ödeme hesabı ve işlem bilgileri, işlemi tamamlamak için gerekli olan bilgileri içerir (örneğin, ödeme yönteminizle ilgili bilgiler, gönderim ayrıntıları ve işlem tutarı). [4]"
+        },
+        {
+            "category": "Cihaz ve Ağ Bilgileri",
+            "data_name": "Cihaz: Donanım ve Sistem Özellikleri",
+            "description": "Hizmete erişilen cihazın marka, model ve mevcut yazılım sürüm detaylarıdır [5].",
+            "evidence_quote": "Bu bilgiler arasında donanım modeli, işletim sistemi bilgileri, pil seviyesi, sinyal gücü, uygulama sürümü, tarayıcı bilgileri... bulunmaktadır. [5]"
+        },
+        {
+            "category": "Cihaz ve Ağ Bilgileri",
+            "data_name": "Cihaz: Batarya (Pil) ve Sinyal",
+            "description": "Cihazın anlık şarj durumu ve bağlı bulunduğu operatör veya ağın çekim gücüdür [5].",
+            "evidence_quote": "Bu bilgiler arasında donanım modeli, işletim sistemi bilgileri, pil seviyesi, sinyal gücü, uygulama sürümü, tarayıcı bilgileri... bulunmaktadır. [5]"
+        },
+        {
+            "category": "Cihaz ve Ağ Bilgileri",
+            "data_name": "Ağ: IP ve Bağlantı Verileri",
+            "description": "Ağ bağlantısını yönlendirmek ve tanımak için kullanılan internet protokolü numarasıdır [5].",
+            "evidence_quote": "Bu bilgiler arasında... dil ve saat dilimi, IP adresi, cihaz işlem bilgileri ve tanımlayıcılar... bulunmaktadır. [5]"
+        },
+        {
+            "category": "Cihaz ve Ağ Bilgileri",
+            "data_name": "Ağ: ISS ve Mobil Şebeke",
+            "description": "Cihaza internet veya hat sağlayan GSM operatörünün ya da telekom servisinin bilgileridir [5].",
+            "evidence_quote": "Bu bilgiler arasında... mobil şebeke, bağlantı bilgileri (telefon numarası, mobil iletişim operatörü veya İnternet servis sağlayıcısı dahil)... bulunmaktadır. [5]"
+        },
+        {
+            "category": "Cihaz ve Ağ Bilgileri",
+            "data_name": "Cihaz: Tarayıcı (Browser) Bilgileri",
+            "description": "Özellikle web tabanlı arayüzleri (WhatsApp Web vb.) kullanırken alınan tarayıcı tanımlayıcı loglarıdır [5].",
+            "evidence_quote": "Bu bilgiler arasında donanım modeli, işletim sistemi bilgileri, pil seviyesi, sinyal gücü, uygulama sürümü, tarayıcı bilgileri... bulunmaktadır. [5]"
+        },
+        {
+            "category": "Cihaz ve Ağ Bilgileri",
+            "data_name": "Ağ: Çerez (Cookie) ve İzleyiciler",
+            "description": "Web kullanımında tercihleri hatırlamak, analitik yapmak veya web seanslarını güvene almak için tarayıcıya bırakılan meta dosyalardır [6, 7].",
+            "evidence_quote": "Web tabanlı Hizmetlerimizi sunmak, deneyimlerinizi iyileştirmek, Hizmetlerimizin nasıl kullanıldığını anlamak ve Hizmetlerimizi özelleştirmek dahil olmak üzere, Hizmetlerimizi yürütmek ve sunmak amacıyla çerezleri kullanırız. [6]"
+        },
+        {
+            "category": "Davranışsal ve Etkileşim Verileri",
+            "data_name": "Davranış: İçerik Etkileşimi ve Kullanım Süresi",
+            "description": "Uygulamanın ve özelliklerinin hangi gün, saat veya aralıklarla kullanıldığına dair eylem meta verisidir [8].",
+            "evidence_quote": "Bu bilgiler; işlemlerinizle ilgili bilgileri (Hizmetlerimizi nasıl kullandığınız... işlem ve etkileşimlerinizin zamanı, sıklığı ve süresi dahil)... kapsar. [8]"
+        },
+        {
+            "category": "Davranışsal ve Etkileşim Verileri",
+            "data_name": "Davranış: Çevrimiçi Durum (Online/Son Görülme)",
+            "description": "Kullanıcının uygulamada an itibarıyla aktif olup olmadığı veya uygulamayı kapattığı son anın zaman damgasıdır [8].",
+            "evidence_quote": "Bu bilgiler arasında... çevrimiçi olup olmadığınız; Hizmetlerimizi en son ne zaman kullandığınız ('son görülme' bilginiz) ve 'hakkımda' kısmındaki bilgileri en son ne zaman güncellediğiniz de yer almaktadır. [8]"
+        },
+        {
+            "category": "Davranışsal ve Etkileşim Verileri",
+            "data_name": "Davranış: Çökme ve Performans Logları",
+            "description": "Uygulamada bir hata gerçekleştiğinde cihazdan otomatik alınan tanılama ve site sistem teşhis kayıtlarıdır [8].",
+            "evidence_quote": "Bu bilgiler; işlemlerinizle ilgili bilgileri... günlük dosyalarını, tanılama, çökme, web sitesi ve performans günlüklerini ve raporlarını kapsar. [8]"
+        },
+        {
+            "category": "Davranışsal ve Etkileşim Verileri",
+            "data_name": "Sosyal: Grup Meta Verileri",
+            "description": "Kullanıcının sosyal etkileşim kurduğu grupların başlıkları ve bu gruplara ait profil metinleridir [8].",
+            "evidence_quote": "Bu bilgiler arasında Hizmetlerimizi kullanmak üzere ne zaman kaydolduğunuz ve mesajlaşma, arama, Durum, gruplar (grup adı, grup resmi, grup açıklaması dahil)... gibi kullandığınız özellikler... de yer almaktadır. [8]"
+        },
+        {
+            "category": "Davranışsal ve Etkileşim Verileri",
+            "data_name": "Davranış: Müşteri Destek İletişimi",
+            "description": "Yardım talebi veya arıza kaydı bildirildiğinde müşteri hizmetleriyle paylaşılan metin ve dosyaların kopyalarıdır [9].",
+            "evidence_quote": "Müşteri desteği için bize başvurduğunuzda... mesajlarınızın kopyaları, faydalı olacağını düşündüğünüz başka bilgiler ve sizinle nasıl iletişime geçeceğimiz... dahil olmak üzere... bilgiler sağlayabilirsiniz. [9]"
+        },
+        {
+            "category": "Fiziksel ve Konum Verileri",
+            "data_name": "Konum: Kesin (GPS)",
+            "description": "Kullanıcının rızasıyla cihaz üzerinden doğrudan elde edilen tam nokta atışı lokasyon/GPS verisidir [10].",
+            "evidence_quote": "konumla ilgili özellikleri kullanmayı seçtiğiniz durumlarda, sizden izin alarak cihazınızdan elde edilen hassas konum bilgilerini toplar ve kullanırız. [10]"
+        },
+        {
+            "category": "Fiziksel ve Konum Verileri",
+            "data_name": "Konum: Yaklaşık (Ağ/IP Tabanlı)",
+            "description": "GPS kapalı olsa dahi IP adresi veya telefon numarası alan kodları ile hesaplanan coğrafi analiz verisidir [10].",
+            "evidence_quote": "Konumla ilgili özelliklerimizi kullanmasanız bile genel konumunuzu (ör. şehir ve ülke) tahmin etmek için IP adreslerini ve telefon numarası alan kodları gibi diğer bilgileri kullanırız. [10]"
+        }
+    ]
+}

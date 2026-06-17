@@ -1,0 +1,137 @@
+{
+    "platform": "Instagram",
+    "data_points": [
+        {
+            "category": "Cihaz ve Ağ Bilgileri (Device & Network)",
+            "data_name": "Cihaz: Donanım ve Sistem Özellikleri",
+            "description": "Kullanıcının kullandığı cihazın donanım ve işletim sistemi gibi yazılım özellikleri toplanmaktadır.",
+            "evidence_quote": "Cihaz nitelikleri ve cihaz yazılımları"
+        },
+        {
+            "category": "Cihaz ve Ağ Bilgileri (Device & Network)",
+            "data_name": "Cihaz: Fiziksel Etkileşimler ve Sensörler",
+            "description": "Kullanıcıların bot olup olmadığını anlamak için uygulamadaki fare hareketleri veya ön plan durumu kayıt altına alınmaktadır.",
+            "evidence_quote": "Uygulamamızın ön planda olup olmadığı veya farenizin hareket edip etmemesi (insanların botlardan ayırt edilmesine yardımcı olabilir) gibi, cihazınızda yapmakta olduğunuz şeyler."
+        },
+        {
+            "category": "Cihaz ve Ağ Bilgileri (Device & Network)",
+            "data_name": "Cihaz: Cihaz Kimliği (Identifier)",
+            "description": "Kullanıcının cihazını diğer benzersiz cihazlardan ayırmak için donanım kimlik bilgileri işlenmektedir.",
+            "evidence_quote": "Cihazınızı başkalarının cihazlarından ayırt eden tanımlayıcılar"
+        },
+        {
+            "category": "Cihaz ve Ağ Bilgileri (Device & Network)",
+            "data_name": "Cihaz: Cihaz İçi Sinyaller",
+            "description": "Cihazın ürettiği veya aldığı arka plan elektronik ve donanım sinyalleri toplanmaktadır.",
+            "evidence_quote": "Cihaz sinyalleri"
+        },
+        {
+            "category": "Cihaz ve Ağ Bilgileri (Device & Network)",
+            "data_name": "Ağ: IP ve Bağlantı Verileri",
+            "description": "Cihazın internete bağlandığı ağın durumu ve cihazın IP adresi kaydedilmektedir.",
+            "evidence_quote": "IP adresiniz dahil olmak kaydıyla, cihazınızın bağlı olduğu ağ hakkındaki bilgiler"
+        },
+        {
+            "category": "Cihaz ve Ağ Bilgileri (Device & Network)",
+            "data_name": "Ağ: Çerez (Cookie) ve İzleyiciler",
+            "description": "İnternet tarayıcılarına yerleştirilen veya cihazda saklanan çerezler ve benzer izleme teknolojilerinden elde edilen veriler toplanmaktadır.",
+            "evidence_quote": "Çerezlerden ve benzer teknolojilerden elde edilen bilgiler"
+        },
+        {
+            "category": "Kimlik ve Finans Bilgileri (Identity & Finance)",
+            "data_name": "Kimlik: Hesap Giriş Bilgileri",
+            "description": "Platforma kayıtlı kullanıcının adı, takma adı ve herkese açık profil görseli işlenmektedir.",
+            "evidence_quote": "Herkese açık profil bilgileriniz (adınız, kullanıcı adınız ve profil resminiz dahil)"
+        },
+        {
+            "category": "Kimlik ve Finans Bilgileri (Identity & Finance)",
+            "data_name": "Finans: Satın Alma ve Harcama Geçmişi",
+            "description": "Kullanıcının platformda gerçekleştirdiği alışveriş işlemleri ve ödeme aracına ait maskelenmiş kredi kartı bilgileri alınmaktadır.",
+            "evidence_quote": "Kısmi kredi kartı bilgileri dahil olmak kaydıyla, yaptığınız satın almalar veya diğer işlemler"
+        },
+        {
+            "category": "Kimlik ve Finans Bilgileri (Identity & Finance)",
+            "data_name": "İçerik: Biyometrik Analiz (Yüz/Ses)",
+            "description": "Kullanıcının hesap desteği alabilmek amacıyla kimlik doğrulaması için gönderdiği özçekim video veya fotoğraflar toplanmaktadır.",
+            "evidence_quote": "Hesap desteği için bizimle iletişime geçtiğinde sağlamanız halinde selfie fotoğrafınız veya videonuz"
+        },
+        {
+            "category": "Kimlik ve Finans Bilgileri (Identity & Finance)",
+            "data_name": "Kimlik: Özel Nitelikli Kişisel Veriler",
+            "description": "Kullanıcının anketlerde açık rızası ile sağladığı dini inanç, siyasi görüş, ırk, etnik köken veya sağlık durumu gibi son derece hassas profil verileri işlenmektedir.",
+            "evidence_quote": "Dini inancınız, cinsel yöneliminiz, siyasi görüşünüz, sağlık durumunuz, ırkınız veya etnik kökeniniz, felsefi inançlarınız veya sendika üyeliğiniz gibi sağlamayı seçtiğiniz ya da katılmayı seçtiğiniz anketlerde sağladığınız ve açık onayınızı verdiğiniz tüm özel korumaya tabi bilgiler"
+        },
+        {
+            "category": "Kimlik ve Finans Bilgileri (Identity & Finance)",
+            "data_name": "Kimlik: Temel İletişim Verileri",
+            "description": "Kullanıcının platforma kaydolduğu veya profilinde belirttiği iletişim kanalları ve e-posta verileri kaydedilmektedir.",
+            "evidence_quote": "E-posta adresi gibi iletişim bilgileriniz dahil olmak üzere, sağladığınız bilgiler ve içerikler"
+        },
+        {
+            "category": "Davranışsal ve Etkileşim Verileri (Behavioral)",
+            "data_name": "İçerik: Yüklenen Medya ve Yorumlar",
+            "description": "Kullanıcının paylaştığı postlar, gönderilerin altına yaptığı yorumlar ve kaydettiği sesli içerikler toplanmaktadır.",
+            "evidence_quote": "Oluşturduğunuz içerikler (ör. gönderiler, yorumlar veya ses içerikleri)"
+        },
+        {
+            "category": "Davranışsal ve Etkileşim Verileri (Behavioral)",
+            "data_name": "İçerik: Kamera ve Galeri Erişimi",
+            "description": "Kullanıcının uygulamanın kamera modüllerinden çektiği veya cihaz galerisinden erişim izni verdiği medya içerikleri toplanmaktadır.",
+            "evidence_quote": "Kamera özelliğimiz veya film rulosu ayarlarınız aracılığıyla ya da sesli özelliklerimiz üzerinden sağladığınız içerikler"
+        },
+        {
+            "category": "Davranışsal ve Etkileşim Verileri (Behavioral)",
+            "data_name": "Davranış: Yapay Zeka Etkileşimleri",
+            "description": "Kullanıcının yapay zeka araçlarıyla girdiği metin tabanlı etkileşimler ve mesaj alışverişleri analiz edilmektedir.",
+            "evidence_quote": "Meta'daki yapay zeka ile etkileşimler ve ilgili meta veriler. Örneğin, Meta'daki yapay zeka ile içerikler ve mesajlar dahil bilgi alışverişleriniz"
+        },
+        {
+            "category": "Davranışsal ve Etkileşim Verileri (Behavioral)",
+            "data_name": "Davranış: İçerik Etkileşimi ve Kullanım Süresi",
+            "description": "Kullanıcının platform üzerinde görüntülediği içeriklerin türleri ve onlara nasıl tepki verdiği izlenmektedir.",
+            "evidence_quote": "Görüntülediğiniz veya etkileşimde bulunduğunuz içerik türleri ve bunlarla nasıl etkileşimde bulunduğunuz"
+        },
+        {
+            "category": "Davranışsal ve Etkileşim Verileri (Behavioral)",
+            "data_name": "Davranış: Uygulama İçi Özellik Kullanımı",
+            "description": "Kullanıcının hangi uygulama modüllerini tercih ettiği ve uygulama içi eylemlerinin neler olduğu takip edilmektedir.",
+            "evidence_quote": "Kullandığınız uygulama ve özellikler ile bunlarda gerçekleştirdiğiniz eylemler"
+        },
+        {
+            "category": "Davranışsal ve Etkileşim Verileri (Behavioral)",
+            "data_name": "Davranış: Etiket Kullanımı",
+            "description": "Kullanıcının gönderilerinde yazdığı veya arattığı konu etiketleri kaydedilmektedir.",
+            "evidence_quote": "Kullandığınız konu etiketleri"
+        },
+        {
+            "category": "Davranışsal ve Etkileşim Verileri (Behavioral)",
+            "data_name": "Davranış: Etkileşim Sıklığı ve Süresi",
+            "description": "Kullanıcının platformda geçirdiği toplam süre, platforma giriş sıklığı ve aktif olduğu zaman dilimleri loglanmaktadır.",
+            "evidence_quote": "Ürünlerimizdeki hareketlerinizin zamanı, sıklığı ve süresi"
+        },
+        {
+            "category": "Davranışsal ve Etkileşim Verileri (Behavioral)",
+            "data_name": "Davranış: İletişim Metadataları (Loglar)",
+            "description": "İlgili yasal hükümler çerçevesinde, kullanıcılar arası alınıp gönderilen mesajların içeriği işlenmektedir.",
+            "evidence_quote": "Yürürlükteki yasalara tabi olmak kaydıyla; içerikleri de dahil olmak üzere, gönderdiğiniz ve aldığınız mesajlar"
+        },
+        {
+            "category": "Davranışsal ve Etkileşim Verileri (Behavioral)",
+            "data_name": "Sosyal: Ağ ve Bağlantılar",
+            "description": "Kullanıcının diğer sayfalar, profiller ve içeriklerle kurduğu beğeni ile takip ilişkileri tutulmaktadır.",
+            "evidence_quote": "gerçekleştirdiğiniz eylemler (beğenmeler gibi) ya da ilişkiler (takip etmeler gibi) hakkındaki bilgileri"
+        },
+        {
+            "category": "Fiziksel ve Konum Verileri (Location)",
+            "data_name": "Konum: Kesin (GPS)",
+            "description": "Cihazın işletim sistemi ayarlarından izin verilerek paylaşılan kesin coğrafi koordinat verileri toplanmaktadır.",
+            "evidence_quote": "Cihaz ayarlarınız aracılığıyla paylaştığınız bilgiler (ör. GPS konumu)"
+        },
+        {
+            "category": "Fiziksel ve Konum Verileri (Location)",
+            "data_name": "Konum: Yaklaşık (Ağ/IP Tabanlı)",
+            "description": "Konumu saptamaya yarayan diğer ağ temelli veya genel lokasyon sinyalleri toplanmaktadır.",
+            "evidence_quote": "Konumla ilgili bilgiler"
+        }
+    ]
+}

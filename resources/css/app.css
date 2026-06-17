@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    /* ─── THEME VARIABLES ─── */
+    :root {
+        --dm-bg: #05050a;
+        --dm-bg-secondary: #0f172a;
+        --dm-bg-card: rgba(15, 23, 42, 0.6);
+        --dm-bg-card-solid: #0f172a;
+        --dm-bg-input: #080810;
+        --dm-text: #ffffff;
+        --dm-text-secondary: #9ca3af;
+        --dm-text-muted: #6b7280;
+        --dm-border: rgba(255, 255, 255, 0.05);
+        --dm-border-hover: rgba(255, 255, 255, 0.1);
+        --dm-nav-bg: rgba(5, 5, 10, 0.95);
+        --dm-nav-bg-transparent: transparent;
+        --dm-footer-bg: rgba(0, 0, 0, 0.1);
+        --dm-glow-opacity: 1;
+        --dm-noise-opacity: 0.4;
+        --dm-grid-color: rgba(255, 255, 255, 0.02);
+        --dm-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+        --dm-glass-bg: rgba(15, 23, 42, 0.4);
+        --dm-glass-border: rgba(255, 255, 255, 0.05);
+        --dm-selection: rgba(59, 130, 246, 0.3);
+    }
+
+    [data-theme="light"] {
+        --dm-bg: #f8fafc;
+        --dm-bg-secondary: #ffffff;
+        --dm-bg-card: rgba(255, 255, 255, 0.8);
+        --dm-bg-card-solid: #ffffff;
+        --dm-bg-input: #f1f5f9;
+        --dm-text: #0f172a;
+        --dm-text-secondary: #475569;
+        --dm-text-muted: #94a3b8;
+        --dm-border: rgba(0, 0, 0, 0.08);
+        --dm-border-hover: rgba(0, 0, 0, 0.15);
+        --dm-nav-bg: rgba(248, 250, 252, 0.95);
+        --dm-nav-bg-transparent: transparent;
+        --dm-footer-bg: rgba(241, 245, 249, 0.8);
+        --dm-glow-opacity: 0.3;
+        --dm-noise-opacity: 0.05;
+        --dm-grid-color: rgba(0, 0, 0, 0.03);
+        --dm-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+        --dm-glass-bg: rgba(255, 255, 255, 0.6);
+        --dm-glass-border: rgba(0, 0, 0, 0.06);
+        --dm-selection: rgba(59, 130, 246, 0.2);
+    }
+
+    /* ─── NOISE TEXTURE ─── */
+    body::before {
+        content: '';
+        position: fixed;
+        inset: 0;
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+        pointer-events: none;
+        z-index: 0;
+        opacity: var(--dm-noise-opacity);
+    }
+
+    /* ─── GRID LINES ─── */
+    body::after {
+        content: '';
+        position: fixed;
+        inset: 0;
+        background-image:
+            linear-gradient(var(--dm-grid-color) 1px, transparent 1px),
+            linear-gradient(90deg, var(--dm-grid-color) 1px, transparent 1px);
+        background-size: 50px 50px;
+        pointer-events: none;
+        z-index: 0;
+    }
+
+    /* ─── GLOBAL SMOOTH OPEN ─── */
+    @keyframes smoothOpen {
+        0% { opacity: 0; }
+        100% { opacity: 1; }
+    }
+}
+
+/* ─── THEME TRANSITION ─── */
+body, body * {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+
+/* Light mode background glow reduction */
+[data-theme="light"] .fixed.inset-0.pointer-events-none,
+[data-theme="light"] .absolute.pointer-events-none {
+    opacity: var(--dm-glow-opacity) !important;
+}
